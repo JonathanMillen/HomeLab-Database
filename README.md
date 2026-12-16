@@ -25,7 +25,8 @@ The dashboard provides an interactive overview of my home lab infrastructure, in
 
 ## Download the Report
 
-Click on HomeLabReport.pbix then click raw
+Click on HomeLabReport.pbix then click View raw.
+Alternatively click PowerBI_Report.png to view a screenshot. 
 
 Microsoft Power BI Desktop is required to open and interact with the downloaded report.
 
